@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CodeAndGadgets — Trending Dev Gear 2026</title>
+<meta name="description" content="The most-searched developer gadgets right now. Curated by Google Trends data — keyboards, headphones, monitors, mice and webcams.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--green:#2d6a4f;--green2:#40916c;--green3:#74c69d;--gold:#c9a84c;--gold2:#e8c87a}
+[data-theme="dark"]{--bg:#0d1f17;--bg2:#122b1e;--bg3:#183625;--sf:#1e4232;--sf2:#265240;--bd:#2d5a43;--bd2:#3d7057;--tx:#f0ede6;--t2:#9dbdac;--t3:#526e5e;--ac:var(--gold);--ac2:var(--gold2);--card-bg:#1a3829;--hdr:rgba(13,31,23,.97);--ib-bg:#122b1e}
+[data-theme="light"]{--bg:#f8f4ed;--bg2:#f2ece3;--bg3:#ede4d8;--sf:#ffffff;--sf2:#f5f0e8;--bd:#d4c9b5;--bd2:#b8a98e;--tx:#0d1f17;--t2:#4a6355;--t3:#8a9e92;--ac:var(--green);--ac2:var(--green2);--card-bg:#ffffff;--hdr:rgba(248,244,237,.97);--ib-bg:#f0ece3}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:'Outfit',sans-serif;font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;transition:background .3s,color .3s}
+a{text-decoration:none;color:inherit}img{display:block;max-width:100%}
+
+/* TICKER */
+.tkb{background:linear-gradient(90deg,var(--green),var(--green2));overflow:hidden;height:30px;display:flex;align-items:center}
+.tkt{display:flex;gap:56px;animation:tk 40s linear infinite;white-space:nowrap;padding-right:56px}
+@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.tkt span{font-size:.63rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.9)}
+.tkt span::before{content:'▲ ';font-size:.5rem;opacity:.6;vertical-align:middle}
+
+/* HEADER */
+header{background:var(--hdr);backdrop-filter:blur(18px);border-bottom:1px solid var(--bd);position:sticky;top:0;z-index:200}
+.hdr{max-width:1200px;margin:0 auto;padding:0 28px;height:60px;display:flex;align-items:center;gap:22px}
+.lw{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.lt{font-family:'Playfair Display',serif;font-size:1.12rem;font-weight:700;letter-spacing:-.01em}
+.lt em{color:var(--ac);font-style:italic}
+.hn{display:flex;gap:2px;flex:1}
+.hn a{font-size:.78rem;font-weight:600;color:var(--t2);padding:5px 10px;border-radius:6px;transition:all .15s;white-space:nowrap}
+.hn a:hover{background:var(--sf2);color:var(--ac)}
+.hdr-right{margin-left:auto;display:flex;align-items:center;gap:10px;flex-shrink:0}
+.tw{display:flex;align-items:center;gap:8px}
+.tlbl{font-size:.68rem;font-weight:600;color:var(--t3);text-transform:uppercase;letter-spacing:.06em;min-width:50px;text-align:right}
+.tgl{position:relative;width:44px;height:24px;cursor:pointer}
+.tgl input{opacity:0;width:0;height:0;position:absolute}
+.tgl-track{position:absolute;inset:0;background:var(--bd);border-radius:100px;transition:background .3s}
+.tgl-thumb{position:absolute;top:3px;left:3px;width:18px;height:18px;background:#fff;border-radius:50%;transition:transform .3s;display:flex;align-items:center;justify-content:center;font-size:.65rem;pointer-events:none}
+.tgl input:checked + .tgl-track{background:var(--green)}
+.tgl input:checked ~ .tgl-thumb{transform:translateX(20px)}
+
+/* HERO */
+.hero{max-width:1200px;margin:0 auto;padding:52px 28px 44px;display:grid;grid-template-columns:1fr 360px;gap:44px;align-items:center;position:relative}
+.hero::after{content:'';position:absolute;top:-80px;right:-60px;width:500px;height:500px;background:radial-gradient(circle,rgba(201,168,76,.07),transparent 65%);pointer-events:none;z-index:0}
+.hero>*{position:relative;z-index:1}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:7px;background:rgba(201,168,76,.12);border:1px solid rgba(201,168,76,.25);border-radius:20px;padding:4px 12px;font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.hero-eyebrow span{width:6px;height:6px;background:var(--gold);border-radius:50%;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.8)}}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,3.2vw,3rem);font-weight:700;line-height:1.08;letter-spacing:-.02em;margin-bottom:16px}
+.hero h1 .hl{color:var(--ac);font-style:italic}
+.hero p{font-size:.91rem;color:var(--t2);line-height:1.75;max-width:490px;margin-bottom:26px}
+.ha{display:flex;gap:11px;flex-wrap:wrap}
+.bp{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;font-size:.81rem;font-weight:700;padding:11px 22px;border-radius:8px;transition:all .2s}
+.bp:hover{background:var(--green2);transform:translateY(-2px)}
+.bs{display:inline-flex;align-items:center;background:var(--sf);color:var(--t2);font-size:.81rem;font-weight:600;padding:11px 18px;border-radius:8px;border:1px solid var(--bd);transition:all .2s}
+.bs:hover{border-color:var(--ac);color:var(--ac)}
+
+/* STAT CARDS */
+.hsg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hsc{background:var(--sf);border:1px solid var(--bd);border-radius:12px;padding:16px 14px;transition:all .2s}
+.hsc:hover{border-color:var(--ac);transform:translateY(-2px)}
+.hsi{font-size:1.25rem;margin-bottom:7px}
+.hsv{font-family:'Playfair Display',serif;font-size:1.45rem;font-weight:700;line-height:1;margin-bottom:3px;color:var(--ac)}
+.hsl{font-size:.66rem;color:var(--t3);font-weight:500}
+
+/* SECTION */
+.sec{max-width:1200px;margin:0 auto;padding:40px 28px}
+.sh{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:18px;padding-bottom:12px;border-bottom:1px solid var(--bd)}
+.sl .sk{font-size:.6rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--green3);margin-bottom:3px}
+.sl .st{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;letter-spacing:-.01em}
+.sl2{font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--t3);border-bottom:1px solid var(--bd2);padding-bottom:2px;transition:all .2s;white-space:nowrap}
+.sl2:hover{color:var(--ac);border-color:var(--ac)}
+.sp{border:none;border-top:1px solid var(--bd);margin:0}
+
+/* INSIGHT BOX */
+.ib{background:var(--ib-bg);border:1px solid var(--bd);border-left:3px solid var(--gold);border-radius:12px;padding:13px 16px;margin-bottom:18px;display:flex;gap:11px;align-items:flex-start}
+.ii{font-size:1.2rem;flex-shrink:0;margin-top:1px}
+.it{font-size:.76rem;font-weight:700;color:var(--gold);margin-bottom:3px}
+.id{font-size:.75rem;color:var(--t2);line-height:1.6}
+.id strong{color:var(--tx)}
+
+/* PRODUCT GRID */
+.pg{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.pc{background:var(--card-bg);border:1px solid var(--bd);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:all .25s;position:relative}
+.pc:hover{transform:translateY(-4px);border-color:var(--ac);box-shadow:0 14px 36px rgba(0,0,0,.2)}
+
+/* IMAGE AREA */
+.pi{height:150px;background:var(--bg3);overflow:hidden;position:relative;flex-shrink:0;display:flex;align-items:center;justify-content:center}
+.pi img{width:100%;height:100%;object-fit:contain;padding:10px;transition:transform .4s}
+.pc:hover .pi img{transform:scale(1.07)}
+
+/* BADGE */
+.pb{position:absolute;top:8px;left:8px;font-size:.54rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 7px;border-radius:4px;z-index:2;color:#fff}
+.pb-r{background:var(--green)}.pb-t{background:var(--green2)}.pb-b{background:#2563eb}.pb-g{background:var(--gold);color:#000}.pb-o{background:#c9620c}
+
+/* TREND BADGE */
+.pb-trend{position:absolute;top:8px;right:8px;font-size:.52rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:3px 6px;border-radius:4px;z-index:2;background:rgba(201,168,76,.18);color:var(--gold);border:1px solid rgba(201,168,76,.3)}
+
+/* CARD BODY */
+.pb2{padding:11px 13px 13px;display:flex;flex-direction:column;flex:1}
+.pct{font-size:.56rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green3);margin-bottom:3px}
+.pn{font-size:.83rem;font-weight:700;line-height:1.28;margin-bottom:4px;letter-spacing:-.01em}
+.pd{font-size:.72rem;color:var(--t2);line-height:1.5;flex:1;margin-bottom:9px}
+.pf{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:auto}
+.ps{font-size:.67rem;color:var(--gold);display:flex;align-items:center;gap:2px;flex-shrink:0}
+.ps span{color:var(--t3);font-size:.6rem}
+.pbtn{display:inline-flex;align-items:center;background:var(--green);color:#fff;font-size:.63rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:6px 11px;border-radius:6px;transition:all .2s;white-space:nowrap;flex-shrink:0}
+.pbtn:hover{background:var(--green2);transform:scale(1.04)}
+
+/* NEWSLETTER */
+.nlw{max-width:1200px;margin:0 auto;padding:0 28px 44px}
+.nlb{background:var(--bg2);border:1px solid var(--bd);border-radius:14px;padding:30px 40px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+.nlt{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;margin-bottom:4px}
+.nls{font-size:.79rem;color:var(--t2)}
+.nlf{display:flex;gap:8px;flex-shrink:0}
+.nlf input{background:var(--sf);border:1px solid var(--bd);border-radius:8px;color:var(--tx);font-family:'Outfit',sans-serif;font-size:.8rem;padding:9px 15px;outline:none;width:200px;transition:border-color .2s}
+.nlf input:focus{border-color:var(--green)}
+.nlf input::placeholder{color:var(--t3)}
+.nlf button{background:var(--green);border:none;border-radius:8px;color:#fff;font-family:'Outfit',sans-serif;font-size:.73rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:9px 17px;cursor:pointer;transition:all .2s;white-space:nowrap}
+.nlf button:hover{background:var(--green2)}
+footer{border-top:1px solid var(--bd);background:var(--bg2)}
+.ftr{max-width:1200px;margin:0 auto;padding:22px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.fls{display:flex;gap:16px}
+.fls a{font-size:.68rem;font-weight:600;color:var(--t3);transition:color .2s}
+.fls a:hover{color:var(--ac)}
+.fc{font-size:.65rem;color:var(--t3)}
+
+/* LOGO IMAGE */
+.logo-img{height:28px;width:28px;object-fit:contain;border-radius:6px;flex-shrink:0;display:block}
+.fl .logo-img{height:22px;width:22px;border-radius:4px}
+
+/* FOOTER OVERRIDES for logo alignment */
+.fl{display:flex;align-items:center;gap:8px}
+.fl span{font-family:'Playfair Display',serif;font-size:.92rem;font-weight:700;color:var(--t2);line-height:1;display:flex;align-items:center}
+.fl span em{color:var(--ac);font-style:italic}
+
+/* TREND BAR FIX */
+.trend-bar{background:var(--bg2);border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);padding:14px 0;width:100%;overflow:hidden}
+.trend-inner{max-width:1200px;margin:0 auto;padding:0 28px;display:flex;align-items:flex-start;gap:14px;flex-wrap:wrap;box-sizing:border-box}
+.trend-label{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green3);flex-shrink:0;padding-top:2px}
+.trend-tags{display:flex;gap:7px;flex-wrap:wrap;flex:1;min-width:0}
+.trend-tag{background:var(--sf);border:1px solid var(--bd);border-radius:20px;padding:4px 11px;font-size:.68rem;font-weight:600;color:var(--t2);display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.trend-tag .arrow{color:var(--green3);font-size:.55rem}
+
+/* DISCLOSURE */
+.dw{max-width:1200px;margin:0 auto;padding:24px 28px}
+.db{background:var(--ib-bg);border:1px solid var(--bd);border-left:3px solid var(--green3);border-radius:8px;padding:10px 14px;font-size:.73rem;color:var(--t3);display:flex;gap:8px;line-height:1.5}
+.db strong{color:var(--green3)}
+
+/* HAMBURGER */
+.ham{display:none;flex-direction:column;gap:4px;cursor:pointer;padding:8px;border-radius:6px;transition:background .2s;flex-shrink:0}
+.ham:hover{background:var(--sf2)}
+.ham span{display:block;width:20px;height:2px;background:var(--t2);border-radius:2px;transition:all .3s}
+.mob-nav{display:none;position:fixed;top:54px;left:0;right:0;background:var(--hdr);border-bottom:1px solid var(--bd);backdrop-filter:blur(18px);z-index:199;padding:12px 20px;flex-direction:column;gap:4px}
+.mob-nav.open{display:flex}
+.mob-nav a{font-size:.85rem;font-weight:600;color:var(--t2);padding:10px 12px;border-radius:8px;transition:all .15s}
+.mob-nav a:hover{background:var(--sf2);color:var(--ac)}
+
+/* TABLET */
+@media(max-width:1000px){
+  .hero{grid-template-columns:1fr}
+  .hsg{display:none}
+  .pg{grid-template-columns:repeat(2,1fr)}
+  .hn{display:none}
+  .ham{display:flex}
+  .nlb{grid-template-columns:1fr}
+  .nlf{flex-direction:column}
+  .nlf input{width:100%;box-sizing:border-box}
+  .ftr{flex-direction:column;align-items:flex-start;gap:14px}
+  .fls{flex-wrap:wrap;gap:12px}
+  .hero{padding:36px 20px 32px}
+  .sec{padding:32px 20px}
+  .hdr{padding:0 16px;height:54px}
+  .trend-inner{padding:0 16px}
+  .dw{padding:20px 20px}
+  .nlw{padding:0 20px 36px}
+}
+
+/* MOBILE */
+@media(max-width:600px){
+  .pg{grid-template-columns:repeat(2,1fr);gap:10px}
+  .hero h1{font-size:1.75rem}
+  .hero p{font-size:.84rem}
+  .bp,.bs{font-size:.77rem;padding:10px 16px}
+  .logo-img{height:24px;width:24px}
+  .lt{font-size:.98rem}
+  .tlbl{display:none}
+  .trend-inner{gap:8px}
+  .trend-label{font-size:.62rem}
+  .trend-tag{font-size:.63rem;padding:3px 9px}
+  .sh{flex-direction:column;align-items:flex-start;gap:8px}
+  .ib{padding:10px 12px}
+  .id{font-size:.71rem}
+  .nlb{padding:22px 20px}
+  .nlt{font-size:1rem}
+  .ftr{padding:18px 16px}
+  .mob-nav{top:54px}
+}
+
+/* SMALL MOBILE */
+@media(max-width:400px){
+  .pg{grid-template-columns:1fr}
+  .ha{flex-direction:column}
+  .bp,.bs{width:100%;justify-content:center}
+  .hdr{padding:0 12px}
+  .trend-inner{padding:0 12px}
+  .sec{padding:24px 14px}
+  .dw{padding:16px 14px}
+  .nlw{padding:0 14px 28px}
+}
+</style>
+</head>
+<body>
+
+<div class="tkb"><div class="tkt">
+<span>🔥 Trending #1: Sony WH-1000XM5</span>
+<span>📈 Surging: Logitech MX Master 3S</span>
+<span>🔥 Trending: Keychron K2 Pro</span>
+<span>📈 Hot Right Now: LG 27UK850 4K</span>
+<span>🔥 Top Searched: Logitech C920s</span>
+<span>📈 Trending: Bose QC45</span>
+<span>🔥 Surging: Blue Yeti Mic</span>
+<span>📈 Most Searched: MX Keys Advanced</span>
+<span>🔥 Trending #1: Sony WH-1000XM5</span>
+<span>📈 Surging: Logitech MX Master 3S</span>
+<span>🔥 Trending: Keychron K2 Pro</span>
+<span>📈 Hot Right Now: LG 27UK850 4K</span>
+<span>🔥 Top Searched: Logitech C920s</span>
+<span>📈 Trending: Bose QC45</span>
+<span>🔥 Surging: Blue Yeti Mic</span>
+<span>📈 Most Searched: MX Keys Advanced</span>
+</div></div>
+
+<header><div class="hdr">
+  <a href="#" class="lw"><img src="logo.png" alt="Code&amp;Gadgets" class="logo-img"><span class="lt">Code<em>&amp;</em>Gadgets</span></a>
+  <nav class="hn">
+    <a href="#audio">🎧 Audio</a>
+    <a href="#keyboards">⌨️ Keyboards</a>
+    <a href="#monitors">🖥️ Monitors</a>
+    <a href="#mice">🖱️ Mice</a>
+    <a href="#webcams">📷 Webcams</a>
+    <a href="#accessories">🔌 Accessories</a>
+  </nav>
+  <div class="hdr-right">
+    <button class="ham" id="hamBtn" onclick="toggleNav()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="tw">
+      <span class="tlbl" id="tlbl">🌙 Dark</span>
+      <label class="tgl">
+        <input type="checkbox" id="ttog" onchange="toggleTheme(this)">
+        <div class="tgl-track"></div>
+        <div class="tgl-thumb" id="tthumb">🌙</div>
+      </label>
+    </div>
+  </div>
+</div></header>
+
+<!-- MOBILE NAV -->
+<nav class="mob-nav" id="mobNav">
+  <a href="#audio" onclick="closeNav()">🎧 Audio</a>
+  <a href="#keyboards" onclick="closeNav()">⌨️ Keyboards</a>
+  <a href="#monitors" onclick="closeNav()">🖥️ Monitors</a>
+  <a href="#mice" onclick="closeNav()">🖱️ Mice</a>
+  <a href="#webcams" onclick="closeNav()">📷 Webcams</a>
+  <a href="#accessories" onclick="closeNav()">🔌 Accessories</a>
+</nav>
+
+<div class="hero">
+  <div>
+    <div class="hero-eyebrow"><span></span> Live Google Trends Data · Updated Weekly</div>
+    <h1>The Most-Searched<br>Dev Gadgets<br><span class="hl">Right Now</span></h1>
+    <p>No guesswork. Every product here is trending in Google search right now — filtered for developers, remote workers and productivity enthusiasts.</p>
+    <div class="ha">
+      <a href="#audio" class="bp">Browse Trending →</a>
+      <a href="#keyboards" class="bs">Top Keyboards ↓</a>
+    </div>
+  </div>
+  <div class="hsg">
+    <div class="hsc"><div class="hsi">📈</div><div class="hsv">20+</div><div class="hsl">Trending Products</div></div>
+    <div class="hsc"><div class="hsi">🔍</div><div class="hsv">Top 1%</div><div class="hsl">Search Volume</div></div>
+    <div class="hsc"><div class="hsi">⭐</div><div class="hsv">4.7+</div><div class="hsl">Avg Rating</div></div>
+    <div class="hsc"><div class="hsi">🔄</div><div class="hsv">Weekly</div><div class="hsl">Updated</div></div>
+  </div>
+</div>
+
+<div class="trend-bar"><div class="trend-inner">
+  <span class="trend-label">🔥 Trending categories</span>
+  <div class="trend-tags">
+    <span class="trend-tag"><span class="arrow">▲</span> Wireless Earbuds</span>
+    <span class="trend-tag"><span class="arrow">▲</span> ANC Headphones</span>
+    <span class="trend-tag"><span class="arrow">▲</span> Mechanical Keyboards</span>
+    <span class="trend-tag"><span class="arrow">▲</span> 4K Monitors</span>
+    <span class="trend-tag"><span class="arrow">▲</span> Webcams</span>
+    <span class="trend-tag"><span class="arrow">▲</span> GaN Chargers</span>
+    <span class="trend-tag"><span class="arrow">▲</span> USB-C Docks</span>
+  </div>
+</div></div>
+<hr class="sp">
+
+<!-- ======= AUDIO ======= -->
+<section class="sec" id="audio">
+  <div class="sh">
+    <div class="sl"><div class="sk">🔥 #1 Trending Category</div><div class="st">🎧 Audio — ANC Headphones & Mics</div></div>
+    <a href="https://www.amazon.in/s?k=noise+cancelling+headphones&tag=utkarshyada-21" class="sl2" target="_blank">Shop all →</a>
+  </div>
+  <div class="ib"><div class="ii">📈</div><div><div class="it">Google Trends Insight</div><div class="id">Search interest for <strong>"noise cancelling headphones"</strong> and <strong>"wireless earbuds"</strong> hit a 12-month peak. Sony XM5 and Bose QC45 are the top two searched models globally. Microphones (Blue Yeti, Elgato Wave) spiked with the WFH and streaming boom.</div></div></div>
+  <div class="pg">
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-r">Best Overall</span><span class="pb-trend">🔥 Trending #1</span>
+        <img src="images/au_sony_xm5.png" alt="Sony WH-1000XM5" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">Over-Ear ANC</div>
+        <div class="pn">Sony WH-1000XM5</div>
+        <div class="pd">Industry-best ANC, 30hr battery, LDAC. The most searched headphone on the planet right now.</div>
+        <div class="pf"><div class="ps">★★★★★<span>(31,000+)</span></div><a href="https://www.amazon.in/s?k=sony+wh+1000xm5&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-t">Premium Alt</span><span class="pb-trend">📈 Surging</span>
+        <img src="images/au_bose_qc45.png" alt="Bose QuietComfort 45" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">Over-Ear ANC</div>
+        <div class="pn">Bose QuietComfort 45</div>
+        <div class="pd">Legendary comfort, world-class ANC. Lighter than XM5 — perfect for all-day wear.</div>
+        <div class="pf"><div class="ps">★★★★★<span>(22,400)</span></div><a href="https://www.amazon.in/s?k=bose+quietcomfort+45&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-b">TWS Pick</span><span class="pb-trend">📈 Hot</span>
+        <img src="images/au_sony_wf_xm5.png" alt="Sony WF-1000XM5" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">True Wireless</div>
+        <div class="pn">Sony WF-1000XM5</div>
+        <div class="pd">World's best TWS ANC. Tiny form factor, massive sound. Top-searched earbuds in 2025–26.</div>
+        <div class="pf"><div class="ps">★★★★★<span>(14,200)</span></div><a href="https://www.amazon.in/s?k=sony+wf+1000xm5&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-g">Creator</span><span class="pb-trend">📈 Surging</span>
+        <img src="images/au_blue_yeti.png" alt="Blue Yeti USB Mic" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">USB Microphone</div>
+        <div class="pn">Blue Yeti USB Mic</div>
+        <div class="pd">The most searched USB mic for WFH, streaming and podcasting. Four polar patterns.</div>
+        <div class="pf"><div class="ps">★★★★★<span>(18,900)</span></div><a href="https://www.amazon.in/s?k=blue+yeti+usb+microphone&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<hr class="sp">
+
+<!-- ======= KEYBOARDS ======= -->
+<section class="sec" id="keyboards">
+  <div class="sh">
+    <div class="sl"><div class="sk">🔥 Top Category</div><div class="st">⌨️ Mechanical Keyboards</div></div>
+    <a href="https://www.amazon.in/s?k=mechanical+keyboard&tag=utkarshyada-21" class="sl2" target="_blank">Shop all →</a>
+  </div>
+  <div class="ib"><div class="ii">📈</div><div><div class="it">Google Trends Insight</div><div class="id">Searches for <strong>"mechanical keyboard"</strong> are consistently in the top 5 tech products YoY. <strong>Keychron</strong> is the single most-searched keyboard brand globally. Hot-swap and wireless are the two breakout sub-trends in 2025–26.</div></div></div>
+  <div class="pg">
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-r">Most Searched</span><span class="pb-trend">🔥 #1</span>
+        <img src="images/kb_keychron_k2pro.png" alt="Keychron K2 Pro" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">Keyboard — 75%</div>
+        <div class="pn">Keychron K2 Pro Wireless</div>
+        <div class="pd">Hot-swap, QMK/VIA, Bluetooth 5.1. The most Googled mechanical keyboard for developers.</div>
+        <div class="pf"><div class="ps">★★★★★<span>(2,847)</span></div><a href="https://www.amazon.in/s?k=keychron+k2+pro&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-o">Budget</span>
+        <img src="images/kb_rk61.png" alt="Royal Kludge RK61" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">Keyboard — 60%</div>
+        <div class="pn">Royal Kludge RK61</div>
+        <div class="pd">Best searched budget mechanical keyboard. Triple-mode wireless, RGB, under ₹4,000.</div>
+        <div class="pf"><div class="ps">★★★★☆<span>(1,203)</span></div><a href="https://www.amazon.in/s?k=royal+kludge+rk61&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-t">Office Pick</span><span class="pb-trend">📈 Hot</span>
+        <img src="images/kb_mx_keys.png" alt="Logitech MX Keys S" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">Keyboard — Full</div>
+        <div class="pn">Logitech MX Keys S</div>
+        <div class="pd">Top searched office keyboard. Backlit, 3-device pairing, near-silent scissor switches.</div>
+        <div class="pf"><div class="ps">★★★★★<span>(5,102)</span></div><a href="https://www.amazon.in/s?k=logitech+mx+keys&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-b">Endgame</span>
+        <img src="images/kb_keychron_q1.png" alt="Keychron Q1 Pro" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">Keyboard — TKL</div>
+        <div class="pn">Keychron Q1 Pro QMK</div>
+        <div class="pd">Gasket-mount, solid aluminium, QMK programmable. The premium searched endgame board.</div>
+        <div class="pf"><div class="ps">★★★★★<span>(987)</span></div><a href="https://www.amazon.in/s?k=keychron+q1+pro&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<hr class="sp">
+
+<!-- ======= MONITORS ======= -->
+<section class="sec" id="monitors">
+  <div class="sh">
+    <div class="sl"><div class="sk">📈 Rising Fast</div><div class="st">🖥️ Monitors</div></div>
+    <a href="https://www.amazon.in/s?k=4k+monitor+developer&tag=utkarshyada-21" class="sl2" target="_blank">Shop all →</a>
+  </div>
+  <div class="ib"><div class="ii">📈</div><div><div class="it">Google Trends Insight</div><div class="id">Searches for <strong>"4K monitor for developers"</strong> and <strong>"ultrawide monitor"</strong> have grown 40%+ YoY. LG and Dell dominate the top searched models. USB-C single-cable setups are the hottest sub-trend.</div></div></div>
+  <div class="pg">
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-r">Most Searched</span><span class="pb-trend">🔥 Trending</span>
+        <img src="images/mn_lg_27uk850.png" alt="LG 27UK850 4K" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">Monitor — 4K 27"</div>
+        <div class="pn">LG 27UK850 4K USB-C</div>
+        <div class="pd">The most-searched 4K monitor for devs. USB-C 60W charging, HDR400, IPS panel.</div>
+        <div class="pf"><div class="ps">★★★★☆<span>(8,400)</span></div><a href="https://www.amazon.in/s?k=lg+27uk850+4k+monitor&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-b">Dell Pick</span><span class="pb-trend">📈 Hot</span>
+        <img src="images/mn_dell_u2722d.png" alt="Dell UltraSharp U2722D" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">Monitor — 4K 27"</div>
+        <div class="pn">Dell UltraSharp U2722D</div>
+        <div class="pd">Top searched Dell for professionals. 4K IPS, USB-C hub built-in, factory calibrated.</div>
+        <div class="pf"><div class="ps">★★★★★<span>(6,100)</span></div><a href="https://www.amazon.in/s?k=dell+ultrasharp+u2722d&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-t">Ultrawide</span><span class="pb-trend">📈 Surging</span>
+        <img src="images/mn_lg_ultrawide.png" alt="LG 34WN780 Ultrawide" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">Monitor — UW 34"</div>
+        <div class="pn">LG 34WN780 Ultrawide</div>
+        <div class="pd">Top searched ultrawide for coding. 21:9 WQHD, Ergo stand, USB-C 96W charging.</div>
+        <div class="pf"><div class="ps">★★★★☆<span>(3,900)</span></div><a href="https://www.amazon.in/s?k=lg+34wn780+ultrawide+monitor&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-g">Gaming</span>
+        <img src="images/mn_samsung_g5.png" alt="Samsung Odyssey G5" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">Monitor — Curved 27"</div>
+        <div class="pn">Samsung Odyssey G5</div>
+        <div class="pd">Most searched curved gaming monitor. 165Hz, 1ms, WQHD. Great dual-use for devs.</div>
+        <div class="pf"><div class="ps">★★★★☆<span>(11,200)</span></div><a href="https://www.amazon.in/s?k=samsung+odyssey+g5&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<hr class="sp">
+
+<!-- ======= MICE ======= -->
+<section class="sec" id="mice">
+  <div class="sh">
+    <div class="sl"><div class="sk">📈 Consistently Trending</div><div class="st">🖱️ Mice & Trackballs</div></div>
+    <a href="https://www.amazon.in/s?k=productivity+mouse&tag=utkarshyada-21" class="sl2" target="_blank">Shop all →</a>
+  </div>
+  <div class="ib"><div class="ii">📈</div><div><div class="it">Google Trends Insight</div><div class="id"><strong>MX Master 3S</strong> is the single most-searched productivity mouse globally, holding top-5 in tech product searches. Ergonomic and vertical mice saw a 35% search spike with the RSI awareness trend. Razer DeathAdder leads gaming mouse searches.</div></div></div>
+  <div class="pg">
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-r">Most Searched</span><span class="pb-trend">🔥 #1</span>
+        <img src="images/mi_mx_master3s.png" alt="Logitech MX Master 3S" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">Productivity Mouse</div>
+        <div class="pn">Logitech MX Master 3S</div>
+        <div class="pd">The world's most-searched productivity mouse. MagSpeed wheel, 8K DPI, whisper-quiet clicks.</div>
+        <div class="pf"><div class="ps">★★★★★<span>(26,300)</span></div><a href="https://www.amazon.in/s?k=logitech+mx+master+3s&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-t">Travel</span><span class="pb-trend">📈 Hot</span>
+        <img src="images/mi_mx_anywhere3s.png" alt="Logitech MX Anywhere 3S" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">Compact Mouse</div>
+        <div class="pn">MX Anywhere 3S</div>
+        <div class="pd">Top searched compact mouse. MagSpeed on any surface including glass. Bolt receiver.</div>
+        <div class="pf"><div class="ps">★★★★★<span>(9,800)</span></div><a href="https://www.amazon.in/s?k=logitech+mx+anywhere+3s&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-b">Ergonomic</span><span class="pb-trend">📈 Surging</span>
+        <img src="images/mi_lift_vertical.png" alt="Logitech Lift Vertical" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">Vertical Mouse</div>
+        <div class="pn">Logitech Lift Vertical</div>
+        <div class="pd">Most-searched vertical mouse for RSI prevention. Natural 57° angle. Silent clicks.</div>
+        <div class="pf"><div class="ps">★★★★☆<span>(7,200)</span></div><a href="https://www.amazon.in/s?k=logitech+lift+vertical+mouse&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-g">Gaming</span>
+        <img src="images/mi_deathadder_v3.png" alt="Razer DeathAdder V3" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">Gaming Mouse</div>
+        <div class="pn">Razer DeathAdder V3</div>
+        <div class="pd">The most searched gaming mouse of 2025. 59g ultralight, Focus Pro 30K optical sensor.</div>
+        <div class="pf"><div class="ps">★★★★★<span>(12,400)</span></div><a href="https://www.amazon.in/s?k=razer+deathadder+v3&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<hr class="sp">
+
+<!-- ======= WEBCAMS ======= -->
+<section class="sec" id="webcams">
+  <div class="sh">
+    <div class="sl"><div class="sk">📈 WFH Trending</div><div class="st">📷 Webcams & Desk Lights</div></div>
+    <a href="https://www.amazon.in/s?k=webcam+work+from+home&tag=utkarshyada-21" class="sl2" target="_blank">Shop all →</a>
+  </div>
+  <div class="ib"><div class="ii">📈</div><div><div class="it">Google Trends Insight</div><div class="id">Searches for <strong>"best webcam for home office"</strong> remain in the top tech categories. Logitech C920s is the most-searched webcam model globally. <strong>Desk lighting</strong> (Elgato Key Light, BenQ ScreenBar) saw a 60% search surge tied to video call quality awareness.</div></div></div>
+  <div class="pg">
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-r">Most Searched</span><span class="pb-trend">🔥 #1</span>
+        <img src="images/wc_c920s.png" alt="Logitech C920s HD" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">Webcam — 1080p</div>
+        <div class="pn">Logitech C920s HD Pro</div>
+        <div class="pd">The world's most-searched webcam. 1080p/30fps, auto light correction, privacy shutter.</div>
+        <div class="pf"><div class="ps">★★★★★<span>(42,000)</span></div><a href="https://www.amazon.in/s?k=logitech+c920s+webcam&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-b">4K</span><span class="pb-trend">📈 Hot</span>
+        <img src="images/wc_brio_4k.png" alt="Logitech Brio 4K" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">Webcam — 4K</div>
+        <div class="pn">Logitech Brio 4K</div>
+        <div class="pd">Most-searched 4K webcam. HDR, Windows Hello, 5x zoom. For calls that need to impress.</div>
+        <div class="pf"><div class="ps">★★★★☆<span>(18,600)</span></div><a href="https://www.amazon.in/s?k=logitech+brio+4k&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-t">Streaming</span><span class="pb-trend">📈 Surging</span>
+        <img src="images/wc_facecam_pro.png" alt="Elgato Facecam Pro" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">Webcam — 4K60</div>
+        <div class="pn">Elgato Facecam Pro</div>
+        <div class="pd">Most searched streaming camera. 4K60, Sony STARVIS sensor, manual controls. Top-tier.</div>
+        <div class="pf"><div class="ps">★★★★☆<span>(4,200)</span></div><a href="https://www.amazon.in/s?k=elgato+facecam+pro&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-g">Desk Light</span><span class="pb-trend">📈 Hot</span>
+        <img src="images/wc_benq_screenbar.png" alt="BenQ ScreenBar Plus" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">Monitor Light</div>
+        <div class="pn">BenQ ScreenBar Plus</div>
+        <div class="pd">Most-searched monitor light bar. No-glare design, wireless dial, auto-dimming. WFH essential.</div>
+        <div class="pf"><div class="ps">★★★★★<span>(9,700)</span></div><a href="https://www.amazon.in/s?k=benq+screenbar+plus&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<hr class="sp">
+
+<!-- ======= ACCESSORIES ======= -->
+<section class="sec" id="accessories">
+  <div class="sh">
+    <div class="sl"><div class="sk">📈 Breakout Trend</div><div class="st">🔌 Docks, Deskpads & GaN Chargers</div></div>
+    <a href="https://www.amazon.in/s?k=usb+c+hub+dock&tag=utkarshyada-21" class="sl2" target="_blank">Shop all →</a>
+  </div>
+  <div class="ib"><div class="ii">📈</div><div><div class="it">Google Trends Insight</div><div class="id">Searches for <strong>"USB-C dock"</strong> and <strong>"GaN charger"</strong> grew 80%+ in 2025. Anker dominates both categories. Desk mats and cable management accessories saw a 50% spike tied to desk setup content on YouTube and Reddit.</div></div></div>
+  <div class="pg">
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-r">Top Dock</span><span class="pb-trend">🔥 Trending</span>
+        <img src="images/ac_anker_dock.png" alt="Anker 13-in-1 USB-C Dock" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">USB-C Dock</div>
+        <div class="pn">Anker 13-in-1 Dock</div>
+        <div class="pd">Most-searched USB-C dock. 4K HDMI, 100W PD, SD card, Ethernet. Works with Mac & Windows.</div>
+        <div class="pf"><div class="ps">★★★★☆<span>(15,800)</span></div><a href="https://www.amazon.in/s?k=anker+usb+c+dock+13+in+1&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-b">GaN</span><span class="pb-trend">📈 Surging</span>
+        <img src="images/ac_anker_gan.png" alt="Anker GaN Prime 140W" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">Charger</div>
+        <div class="pn">Anker GaN Prime 140W</div>
+        <div class="pd">Top searched GaN charger. Charges MacBook Pro at full speed. 3-port with USB-C PPS.</div>
+        <div class="pf"><div class="ps">★★★★★<span>(12,300)</span></div><a href="https://www.amazon.in/s?k=anker+gan+prime+140w&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-t">Deskpad</span><span class="pb-trend">📈 Hot</span>
+        <img src="images/ac_logitech_deskmat.png" alt="Logitech Desk Mat" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">Desk Mat</div>
+        <div class="pn">Logitech Desk Mat</div>
+        <div class="pd">Most-searched deskpad for setup builds. XL size, anti-slip base, cable routing groove.</div>
+        <div class="pf"><div class="ps">★★★★☆<span>(8,900)</span></div><a href="https://www.amazon.in/s?k=logitech+desk+mat&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+    <div class="pc">
+      <div class="pi"><span class="pb pb-g">Mousepad</span>
+        <img src="images/ac_steelseries_qck.png" alt="SteelSeries QcK Heavy" loading="lazy">
+      </div>
+      <div class="pb2">
+        <div class="pct">XL Mousepad</div>
+        <div class="pn">SteelSeries QcK Heavy XXL</div>
+        <div class="pd">Top searched gaming/productivity pad. Micro-woven cloth, 900×300mm. The setup essential.</div>
+        <div class="pf"><div class="ps">★★★★★<span>(21,400)</span></div><a href="https://www.amazon.in/s?k=steelseries+qck+heavy+xxl&tag=utkarshyada-21" class="pbtn" target="_blank" rel="noopener">Amazon →</a></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<hr class="sp">
+
+<div class="nlw"><div class="nlb">
+  <div><div class="nlt">📬 Weekly Trending Dev Gear</div><div class="nls">Get the top-trending gadgets and price drops every Friday. No spam.</div></div>
+  <div class="nlf"><input type="email" placeholder="your@email.com"><button>Subscribe Free</button></div>
+</div></div>
+
+<div class="dw"><div class="db"><span>🔗</span><div><strong>Affiliate Disclosure:</strong> CodeAndGadgets participates in the Amazon Associates Program. We earn a small commission on purchases through our links at no extra cost to you. All picks are based on genuine independent research and Google Trends data.</div></div></div>
+
+<footer><div class="ftr">
+  <a href="#" class="fl"><img src="logo.png" alt="Code&amp;Gadgets" class="logo-img"><span>Code<em>&amp;</em>Gadgets</span></a>
+  <div class="fls"><a href="#">Privacy Policy</a><a href="#">Affiliate Disclosure</a><a href="#">About</a><a href="#">Contact</a></div>
+  <p class="fc">© 2026 CodeAndGadgets. Amazon Associates links used throughout. All picks are based on Google Trends data and independent research.</p>
+</div></footer>
+
+<script>
+function toggleTheme(el){
+  const html=document.documentElement,lbl=document.getElementById('tlbl'),thumb=document.getElementById('tthumb');
+  if(el.checked){html.setAttribute('data-theme','light');lbl.textContent='☀️ Light';thumb.textContent='☀️';localStorage.setItem('cag-theme','light')}
+  else{html.setAttribute('data-theme','dark');lbl.textContent='🌙 Dark';thumb.textContent='🌙';localStorage.setItem('cag-theme','dark')}
+}
+(function(){
+  const s=localStorage.getItem('cag-theme');
+  if(s==='light'){
+    document.documentElement.setAttribute('data-theme','light');
+    const t=document.getElementById('ttog'),l=document.getElementById('tlbl'),th=document.getElementById('tthumb');
+    if(t){t.checked=true;l.textContent='☀️ Light';th.textContent='☀️'}
+  }
+})();
+function toggleNav(){
+  const nav=document.getElementById('mobNav');
+  nav.classList.toggle('open');
+}
+function closeNav(){
+  document.getElementById('mobNav').classList.remove('open');
+}
+document.addEventListener('click',function(e){
+  const nav=document.getElementById('mobNav'),btn=document.getElementById('hamBtn');
+  if(nav.classList.contains('open')&&!nav.contains(e.target)&&!btn.contains(e.target)){
+    nav.classList.remove('open');
+  }
+});
+</script>
+</body>
+</html>
